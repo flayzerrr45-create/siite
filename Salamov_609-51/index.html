@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexcent</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <img src="figma_export/Logo.svg" alt="Nexcent" />
+      </a>
+
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Service</a>
+        <a href="#">Feature</a>
+        <a href="#">Product</a>
+        <a href="#">Testimonial</a>
+        <a href="#">FAQ</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="btn btn--ghost">Login</a>
+        <a href="#" class="btn btn--primary">Sign up</a>
+      </div>
+
+      <button class="menu-toggle" id="menuBtn" aria-label="Open menu">
+        <img src="figma_export/hugeicons_menu-11.svg" alt="" />
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu__header">
+      <a href="#" class="logo">
+        <img src="figma_export/Logo.svg" alt="Nexcent" />
+      </a>
+      <button class="mobile-menu__close" id="closeBtn" aria-label="Close menu">×</button>
+    </div>
+
+    <nav class="mobile-menu__nav">
+      <a href="#">Home</a>
+      <a href="#">Service</a>
+      <a href="#">Feature</a>
+      <a href="#">Product</a>
+      <a href="#">Testimonial</a>
+      <a href="#">FAQ</a>
+    </nav>
+
+    <div class="mobile-menu__actions">
+      <a href="#" class="btn btn--ghost btn--full">Login</a>
+      <a href="#" class="btn btn--primary btn--full">Sign up</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <h1>Lessons and insights<br><span>from 8 years</span></h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum nisi aliquet volutpat pellentesque volutpat est.</p>
+        <a href="#" class="btn btn--primary">Register</a>
+      </div>
+      <div class="hero__image">
+        <img src="figma_export/Illustration.png" alt="Illustration" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section class="clients">
+    <div class="container">
+      <h2>Our Clients</h2>
+      <p class="subtitle">We have been working with some Fortune 500+ clients</p>
+      <div class="clients__logos">
+        <img src="figma_export/clients-logo-1.svg" alt="Client 1" />
+        <img src="figma_export/clients-logo-2.svg" alt="Client 2" />
+        <img src="figma_export/clients-logo-3.svg" alt="Client 3" />
+        <img src="figma_export/clients-logo-4.svg" alt="Client 4" />
+        <img src="figma_export/clients-logo-5.svg" alt="Client 5" />
+        <img src="figma_export/clients-logo-6.svg" alt="Client 6" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="community">
+    <div class="container">
+      <h2>Manage your entire community<br>in a single system</h2>
+      <p class="subtitle">Who is Nextcent suitable for?</p>
+
+      <div class="community__cards">
+        <article class="card">
+          <div class="card__icon">
+            <img src="figma_export/manage-1.svg" alt="" />
+          </div>
+          <h3>Membership Organisations</h3>
+          <p>Our membership management software provides full automation of membership renewals and payments</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">
+            <img src="figma_export/manage-2.svg" alt="" />
+          </div>
+          <h3>National Associations</h3>
+          <p>Our membership management software provides full automation of membership renewals and payments</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon">
+            <img src="figma_export/manage-3.svg" alt="" />
+          </div>
+          <h3>Clubs & Groups</h3>
+          <p>Our membership management software provides full automation of membership renewals and payments</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="figma_export/Logo.svg" alt="Nexcent" class="footer__logo" />
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#">About us</a>
+        <a href="#">Blog</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact us</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Support</h4>
+        <a href="#">Help center</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Legal</a>
+        <a href="#">Privacy policy</a>
+      </div>
+
+      <div class="footer__col footer__subscribe">
+        <h4>Stay up to date</h4>
+        <form class="subscribe" onsubmit="return false;">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" aria-label="Subscribe">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2L11 13" />
+              <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+            </svg>
+          </button>
+        </form>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">X</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>Copyright © 2020 Nexcent ltd. All rights reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const closeBtn = document.getElementById('closeBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', function () {
+        mobileMenu.classList.add('open');
+      });
+    }
+
+    if (closeBtn && mobileMenu) {
+      closeBtn.addEventListener('click', function () {
+        mobileMenu.classList.remove('open');
+      });
+    }
+
+    // Закрывать при клике по ссылкам
+    if (mobileMenu) {
+      const links = mobileMenu.querySelectorAll('a');
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileMenu.classList.remove('open');
+        });
+      });
+    }
+  </script>
+</body>
+</html>
